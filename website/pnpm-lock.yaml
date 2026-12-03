@@ -43,7 +43,7 @@ devDependencies:
     version: 5.0.0(eslint-config-prettier@8.7.0)(eslint@8.36.0)(prettier@3.0.0)
   open-props:
     specifier: ^1.5.3
-    version: 1.5.6
+    version: 1.7.23
   open-props-scss:
     specifier: ^0.6.0
     version: 0.6.0
@@ -4255,8 +4255,8 @@ packages:
     resolution: {integrity: sha512-qPoCn0YURqs0pHjIaHs/uQyDpWxdYdPTTxhb69kq7OgrlX31fKXpjDxUQXBdxEGN0E4y0t17a0y+lV48yJaDeQ==}
     dev: true
 
-  /open-props@1.5.6:
-    resolution: {integrity: sha512-6tT/bceFvFLjYIERWAZd2iO5I6Gggn5/iuv7VRf0G6HICcDsw4PPmuAuqBlnWABmdAA42/kbqfkngQ5ACmrzCg==}
+  /open-props@1.7.23:
+    resolution: {integrity: sha512-+xyrJmxV9QUBFbSwPROYhOg/FLXry+uuPr4R+B5EaE4556Oc18/8ZC/fL5A+/lbRSwNvA0Alh+C0KpyFWLmLZg==}
     dev: true
 
   /open@8.4.2:
